@@ -1,0 +1,21 @@
+# 이 폴더에는 프로젝트와 무관한 파일도 있어서, 올릴 파일만 골라 적는다
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/server.py
+!/build.py
+!/vendor/
+/vendor/*
+!/vendor/gesture_recognizer.task
+!/vendor/pkg/
+/vendor/pkg/*
+!/vendor/pkg/package/
+/vendor/pkg/package/*
+!/vendor/pkg/package/LICENSE
+!/vendor/pkg/package/NOTICE
+!/vendor/pkg/package/vision_bundle.mjs
+!/vendor/pkg/package/wasm/
+/vendor/pkg/package/wasm/*
+!/vendor/pkg/package/wasm/vision_wasm_internal.js
+!/vendor/pkg/package/wasm/vision_wasm_internal.wasm
